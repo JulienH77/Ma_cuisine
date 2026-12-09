@@ -1,19 +1,19 @@
 window.CUISINE_DATA = {
   "version": 1,
-  "updated": "2026-12-07",
-  "note": "Inventaire reconstitué à partir du projet Cuisine. Dernier bilan détaillé : 7 décembre à 23 h 15. Repas du 8 décembre non confirmé. Les quantités antérieures ou approximatives sont à vérifier.",
+  "updated": "2026-12-09",
+  "note": "Dernier inventaire détaillé : 7 décembre à 23 h 15 ; repas du 8 décembre enregistré. Quantités antérieures ou approximatives à vérifier.",
   "inventory": [
     {
       "id": "magret",
       "name": "Magret de canard",
       "category": "Viandes",
       "location": "Réfrigérateur",
-      "quantity": 1,
+      "quantity": 0,
       "unit": "pièce",
       "date": "2026-12-19",
       "dateType": "à vérifier",
       "status": "confirmé",
-      "note": "Date du dernier bilan ; vérifier étiquette (date initiale des 3 magrets : 17/12)."
+      "note": "Date du dernier bilan ; vérifier étiquette (date initiale des 3 magrets : 17/12). Magret consommé le 08/12."
     },
     {
       "id": "magrets-reserve",
@@ -32,24 +32,24 @@ window.CUISINE_DATA = {
       "name": "Pommes de terre grenailles",
       "category": "Légumes",
       "location": "Placard",
-      "quantity": 250,
+      "quantity": null,
       "unit": "g",
       "date": "",
       "dateType": "",
-      "status": "estimé",
-      "note": "200–300 g"
+      "status": "à vérifier",
+      "note": "Dernières 200–300 g prévues au repas du 08/12 ; quantité exacte utilisée et éventuel reste non confirmés."
     },
     {
       "id": "courgette",
       "name": "Courgettes",
       "category": "Légumes",
       "location": "Réfrigérateur",
-      "quantity": 2,
+      "quantity": 1,
       "unit": "pièces",
       "date": "",
       "dateType": "",
       "status": "confirmé",
-      "note": ""
+      "note": "Une courgette utilisée le 08/12 ; reste une selon le dernier bilan."
     },
     {
       "id": "champignon",
@@ -841,7 +841,7 @@ window.CUISINE_DATA = {
       "id": "magret-grenailles",
       "name": "Magret entier, grenailles et courgette",
       "category": "Viande",
-      "status": "prévue",
+      "status": "à refaire",
       "minutes": 35,
       "servings": 1,
       "ingredients": [
@@ -854,7 +854,7 @@ window.CUISINE_DATA = {
         {
           "id": "grenailles",
           "name": "Grenailles",
-          "amount": 250,
+          "amount": 150,
           "unit": "g"
         },
         {
@@ -876,7 +876,7 @@ window.CUISINE_DATA = {
         "Poêle",
         "Couteau"
       ],
-      "note": "Magret entier souhaité ; repas prévu le 8 ou 9/12, non confirmé.",
+      "note": "Testé le 08/12/2026 : délicieux, mais trop copieux en pommes de terre. Suggestion pour la prochaine fois : 150 g de grenailles et une courgette entière. Quantité initiale reconstituée : 250 g.",
       "rating": null,
       "photo": ""
     },
@@ -1268,22 +1268,25 @@ window.CUISINE_DATA = {
       "rating": null,
       "note": "1 œuf.",
       "photo": ""
+    },
+    {
+      "id": "m-2026-12-08-magret",
+      "date": "2026-12-08",
+      "recipeId": "magret-grenailles",
+      "name": "Magret entier, grenailles et courgette",
+      "verdict": "adoré",
+      "rating": null,
+      "note": "Un délice, mais un peu lourd : trop de pommes de terre. Réduire les grenailles la prochaine fois.",
+      "photo": ""
     }
   ],
   "plans": [
-    {
-      "id": "plan-1",
-      "date": "2026-12-09",
-      "recipeId": "magret-grenailles",
-      "name": "Magret + grenailles + courgette",
-      "note": "Proposé le 8 ou 9 ; vérifier s’il a déjà été mangé."
-    },
     {
       "id": "plan-2",
       "date": "2026-12-09",
       "recipeId": "nouilles-champignons",
       "name": "Nouilles aux champignons",
-      "note": "À décaler si magret ce jour."
+      "note": "Proposé pour le 9 décembre ; à confirmer."
     },
     {
       "id": "plan-3",
@@ -1323,12 +1326,6 @@ window.CUISINE_DATA = {
     {
       "id": "s3",
       "name": "Vérifier si les champignons et oignons ont été congelés",
-      "done": false,
-      "note": "Contrôle inventaire, pas nécessairement un achat."
-    },
-    {
-      "id": "s4",
-      "name": "Confirmer le repas du 8 décembre",
       "done": false,
       "note": "Contrôle inventaire, pas nécessairement un achat."
     }
