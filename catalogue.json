@@ -203,6 +203,15 @@
           ]
         }
       ]
+    },
+    {
+      "id": "nouilles-saumon",
+      "title": "Nouilles sautées au saumon caramélisé et œuf",
+      "category": "Nouilles",
+      "minutes": 25,
+      "servings": 1,
+      "file": "recettes/nouilles-saumon.html",
+      "realisations": []
     }
   ]
 }
