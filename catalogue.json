@@ -49,7 +49,9 @@
           "date": "2026-12-06",
           "avis": "adoré",
           "note": "Très bon repas ; 250 g de bison, environ 250 g de grenailles et une courgette entière (270 g).",
-          "photos": []
+          "photos": [
+            "photos/bison-grenailles/2026-12-06-01.jpg"
+          ]
         }
       ]
     },
@@ -66,7 +68,9 @@
           "date": "2026-12-08",
           "avis": "adoré",
           "note": "Un délice, mais un peu lourd : trop de pommes de terre. Réduire les grenailles la prochaine fois.",
-          "photos": []
+          "photos": [
+            "photos/magret-grenailles/2026-12-08-01.jpg"
+          ]
         }
       ]
     },
@@ -83,7 +87,9 @@
           "date": "2026-12-09",
           "avis": "aimé",
           "note": "Très bon, mais moins apprécié que les Yum Yum. Nouilles extra-larges aux œufs : 2 boules de 45 g. Œuf cuit séparément, découpé en petits morceaux et mélangé aux nouilles. À retester avec des nouilles rondes.",
-          "photos": []
+          "photos": [
+            "photos/nouilles-champignons/2026-12-09-01.jpg"
+          ]
         }
       ]
     },
@@ -171,7 +177,28 @@
           "date": "2026-12-06",
           "avis": "adoré",
           "note": "Deux gâteaux (rond et rectangulaire), délicieux. Recette rééquilibrée après un excès de farine.",
-          "photos": []
+          "photos": [
+            "photos/moelleux-orange/2026-12-06-01.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pain-epices",
+      "title": "Pain d’épices au miel",
+      "category": "Dessert",
+      "minutes": 85,
+      "servings": 8,
+      "file": "recettes/pain-epices.html",
+      "realisations": [
+        {
+          "id": "m-2026-12-02-pain-epices",
+          "date": "2026-12-02",
+          "avis": "non noté",
+          "note": "Pain d’épices préparé le 2 décembre. Résultat assez clair, proche d’un cake au miel. Cuisson rapportée : 52 min à 160 °C, puis 15 min à 150 °C. Quantité exacte de miel incertaine.",
+          "photos": [
+            "photos/pain-epices/2026-12-02-01.jpg"
+          ]
         }
       ]
     }
