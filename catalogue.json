@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "updated": "2026-12-09",
+  "recipes": [
+    {
+      "id": "nouilles-beurre",
+      "title": "Nouilles sautées beurre, ail, soja et œuf",
+      "category": "Nouilles",
+      "minutes": 15,
+      "servings": 1,
+      "file": "recettes/nouilles-beurre.html",
+      "realisations": [
+        {
+          "id": "m1",
+          "date": "2026-12-05",
+          "avis": "adoré",
+          "note": "Délicieux ; goût du beurre particulièrement apprécié.",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "id": "nouilles-adjika",
+      "title": "Nouilles curry sautées à l’adjika et œuf",
+      "category": "Nouilles",
+      "minutes": 15,
+      "servings": 1,
+      "file": "recettes/nouilles-adjika.html",
+      "realisations": [
+        {
+          "id": "m3",
+          "date": "2026-12-07",
+          "avis": "non noté",
+          "note": "1 œuf.",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "id": "bison-grenailles",
+      "title": "Bison mariné et pommes grenailles",
+      "category": "Viande",
+      "minutes": 30,
+      "servings": 1,
+      "file": "recettes/bison-grenailles.html",
+      "realisations": [
+        {
+          "id": "m2",
+          "date": "2026-12-06",
+          "avis": "non noté",
+          "note": "250 g de bison et environ 250 g de grenailles.",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "id": "magret-grenailles",
+      "title": "Magret entier, grenailles et courgette",
+      "category": "Viande",
+      "minutes": 35,
+      "servings": 1,
+      "file": "recettes/magret-grenailles.html",
+      "realisations": [
+        {
+          "id": "m-2026-12-08-magret",
+          "date": "2026-12-08",
+          "avis": "adoré",
+          "note": "Un délice, mais un peu lourd : trop de pommes de terre. Réduire les grenailles la prochaine fois.",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "id": "nouilles-champignons",
+      "title": "Nouilles sautées aux champignons",
+      "category": "Nouilles",
+      "minutes": 20,
+      "servings": 1,
+      "file": "recettes/nouilles-champignons.html",
+      "realisations": []
+    },
+    {
+      "id": "veloute",
+      "title": "Velouté potimarron et châtaignes",
+      "category": "Soupe",
+      "minutes": 40,
+      "servings": 3,
+      "file": "recettes/veloute.html",
+      "realisations": []
+    },
+    {
+      "id": "poulet-courgette",
+      "title": "Poulet caramélisé et courgette",
+      "category": "Viande",
+      "minutes": 25,
+      "servings": 1,
+      "file": "recettes/poulet-courgette.html",
+      "realisations": []
+    },
+    {
+      "id": "penne-thon",
+      "title": "Penne crémeuses au thon",
+      "category": "Pâtes",
+      "minutes": 20,
+      "servings": 1,
+      "file": "recettes/penne-thon.html",
+      "realisations": []
+    },
+    {
+      "id": "pommes-fondantes",
+      "title": "Pommes fondantes au caramel beurre salé",
+      "category": "Dessert",
+      "minutes": 25,
+      "servings": 2,
+      "file": "recettes/pommes-fondantes.html",
+      "realisations": []
+    },
+    {
+      "id": "poulet-adjika",
+      "title": "Poulet sauté à l’adjika",
+      "category": "Viande",
+      "minutes": 20,
+      "servings": 1,
+      "file": "recettes/poulet-adjika.html",
+      "realisations": []
+    },
+    {
+      "id": "poulet-curry",
+      "title": "Poulet au curry crémeux",
+      "category": "Viande",
+      "minutes": 25,
+      "servings": 1,
+      "file": "recettes/poulet-curry.html",
+      "realisations": []
+    }
+  ]
+}
