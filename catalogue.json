@@ -30,8 +30,8 @@
         {
           "id": "m3",
           "date": "2026-12-07",
-          "avis": "non noté",
-          "note": "1 œuf.",
+          "avis": "adoré",
+          "note": "Délicieux ; 1 œuf, Yum Yum Curry.",
           "photos": []
         }
       ]
@@ -47,8 +47,8 @@
         {
           "id": "m2",
           "date": "2026-12-06",
-          "avis": "non noté",
-          "note": "250 g de bison et environ 250 g de grenailles.",
+          "avis": "adoré",
+          "note": "Très bon repas ; 250 g de bison, environ 250 g de grenailles et une courgette entière (270 g).",
           "photos": []
         }
       ]
@@ -77,7 +77,15 @@
       "minutes": 20,
       "servings": 1,
       "file": "recettes/nouilles-champignons.html",
-      "realisations": []
+      "realisations": [
+        {
+          "id": "m-2026-12-09-champignons",
+          "date": "2026-12-09",
+          "avis": "aimé",
+          "note": "Très bon, mais moins apprécié que les Yum Yum. Nouilles extra-larges aux œufs : 2 boules de 45 g. Œuf cuit séparément, découpé en petits morceaux et mélangé aux nouilles. À retester avec des nouilles rondes.",
+          "photos": []
+        }
+      ]
     },
     {
       "id": "veloute",
@@ -132,6 +140,40 @@
       "servings": 1,
       "file": "recettes/poulet-curry.html",
       "realisations": []
+    },
+    {
+      "id": "nouilles-miel-soja",
+      "title": "Nouilles sautées miel-soja et œuf",
+      "category": "Nouilles",
+      "minutes": 12,
+      "servings": 1,
+      "file": "recettes/nouilles-miel-soja.html",
+      "realisations": [
+        {
+          "id": "m-2026-12-06-nouilles-miel-soja",
+          "date": "2026-12-06",
+          "avis": "adoré",
+          "note": "Préparées avec un œuf ; recette appréciée.",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "id": "moelleux-orange",
+      "title": "Moelleux à l’orange",
+      "category": "Dessert",
+      "minutes": 100,
+      "servings": 10,
+      "file": "recettes/moelleux-orange.html",
+      "realisations": [
+        {
+          "id": "m-2026-12-06-moelleux-orange",
+          "date": "2026-12-06",
+          "avis": "adoré",
+          "note": "Deux gâteaux (rond et rectangulaire), délicieux. Recette rééquilibrée après un excès de farine.",
+          "photos": []
+        }
+      ]
     }
   ]
 }
