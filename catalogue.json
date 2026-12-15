@@ -220,7 +220,17 @@
       "minutes": 12,
       "servings": 1,
       "file": "recettes/nouilles-miel-gingembre.html",
-      "realisations": []
+      "realisations": [
+        {
+          "id": "m-2026-12-15-nouilles-miel-gingembre",
+          "date": "2026-12-15",
+          "avis": "adoré",
+          "note": "« J’aime beaucoup. C’est vraiment bon. » Dosages réels du miel, du soja et de l’eau de cuisson approximatifs ; sauce initialement abondante, réduite à la poêle avec les nouilles avant ajout de l’œuf. Conserver les quantités proposées comme base pour le prochain essai.",
+          "photos": [
+            "photos/nouilles-miel-gingembre/2026-12-15-01.jpg"
+          ]
+        }
+      ]
     }
   ]
 }
