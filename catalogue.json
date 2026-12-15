@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-15",
   "recipes": [
     {
       "id": "nouilles-beurre",
@@ -211,6 +211,15 @@
       "minutes": 25,
       "servings": 1,
       "file": "recettes/nouilles-saumon.html",
+      "realisations": []
+    },
+    {
+      "id": "nouilles-miel-gingembre",
+      "title": "Nouilles sautées au miel et gingembre",
+      "category": "Nouilles",
+      "minutes": 12,
+      "servings": 1,
+      "file": "recettes/nouilles-miel-gingembre.html",
       "realisations": []
     }
   ]
