@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "recipes": [
     {
       "id": "nouilles-beurre",
@@ -229,6 +229,23 @@
           "photos": [
             "photos/nouilles-miel-gingembre/2026-12-15-01.jpg"
           ]
+        }
+      ]
+    },
+    {
+      "id": "amandier-vanille",
+      "title": "Amandier moelleux à la vanille",
+      "category": "Dessert",
+      "minutes": 50,
+      "servings": 8,
+      "file": "recettes/amandier-vanille.html",
+      "realisations": [
+        {
+          "id": "m-2026-12-18-amandier-vanille",
+          "date": "2026-12-18",
+          "avis": null,
+          "note": "Moule à bords hauts en forme de fleur. Minuteur réglé à 35 min, durée finale à confirmer.",
+          "photos": []
         }
       ]
     }
