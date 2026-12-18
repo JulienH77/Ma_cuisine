@@ -100,7 +100,15 @@
       "minutes": 40,
       "servings": 3,
       "file": "recettes/veloute.html",
-      "realisations": []
+      "realisations": [
+        {
+          "id": "m-2026-12-18-veloute",
+          "date": "2026-12-18",
+          "avis": null,
+          "note": "Version du 18 décembre : 1 potimarron de 1 kg, 1 oignon, 20 g de beurre, 600 ml d’eau, 1 cube de volaille et 150 g de marrons égouttés. Cuisson 20 min puis 10 min avec les marrons. Crème prévue au service, 4 cl pour 50 cl.",
+          "photos": []
+        }
+      ]
     },
     {
       "id": "poulet-courgette",
