@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "recipes": [
+    {
+      "id": "magret-miel-balsamique",
+      "title": "Magret au miel et au balsamique",
+      "category": "Viande",
+      "minutes": 80,
+      "servings": 2,
+      "file": "recettes/magret-miel-balsamique.html",
+      "realisations": []
+    },
     {
       "id": "nouilles-beurre",
       "title": "Nouilles sautées beurre, ail, soja et œuf",
