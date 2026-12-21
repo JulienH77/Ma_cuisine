@@ -1,16 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "recipes": [
-    {
-      "id": "magret-miel-balsamique",
-      "title": "Magret au miel et au balsamique",
-      "category": "Viande",
-      "minutes": 80,
-      "servings": 2,
-      "file": "recettes/magret-miel-balsamique.html",
-      "realisations": []
-    },
     {
       "id": "nouilles-beurre",
       "title": "Nouilles sautées beurre, ail, soja et œuf",
@@ -114,8 +105,10 @@
           "id": "m-2026-12-18-veloute",
           "date": "2026-12-18",
           "avis": null,
-          "note": "Version du 18 décembre : 1 potimarron de 1 kg, 1 oignon, 20 g de beurre, 600 ml d’eau, 1 cube de volaille et 150 g de marrons égouttés. Cuisson 20 min puis 10 min avec les marrons. Crème prévue au service, 4 cl pour 50 cl.",
-          "photos": []
+          "note": "Version du 18 décembre : 1 potimarron de 1 kg, 1 oignon, 20 g de beurre, 600 ml d’eau, 1 cube de volaille et 150 g de marrons égouttés. Cuisson 20 min puis 10 min avec les marrons. Crème prévue au service, 4 cl pour 50 cl. Servi avec des éclats de marrons dorés.",
+          "photos": [
+            "photos/veloute/2026-12-18-01.jpg"
+          ]
         }
       ]
     },
@@ -260,9 +253,11 @@
         {
           "id": "m-2026-12-18-amandier-vanille",
           "date": "2026-12-18",
-          "avis": null,
-          "note": "Moule à bords hauts en forme de fleur. Minuteur réglé à 35 min, durée finale à confirmer.",
-          "photos": []
+          "avis": "adoré",
+          "note": "Délicieux, particulièrement apprécié à deux. Préparé la veille dans un moule en forme de fleur avec 175 g de poudre d’amandes complète. Amandes effilées grillées en fin de cuisson et sucre glace au service.",
+          "photos": [
+            "photos/amandier-vanille/2026-12-18-01.jpg"
+          ]
         }
       ]
     }
