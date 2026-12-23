@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "recipes": [
     {
       "id": "nouilles-beurre",
@@ -258,6 +258,13 @@
           "photos": [
             "photos/amandier-vanille/2026-12-18-01.jpg"
           ]
+        },
+        {
+          "id": "m-2026-12-23-amandier-vanille",
+          "date": "2026-12-23",
+          "avis": "non noté",
+          "note": "Moule à manqué rond en métal, profond, à bords en forme de fleur.",
+          "photos": []
         }
       ]
     }
